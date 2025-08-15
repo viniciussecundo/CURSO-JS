@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: black; /*só funciona no css*/
+        font: 20pt arial;
+        color: white;
+        h1 {
+          color: brown;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>fluminense</h1>
+    <!-- só funciona no html-->
+    <p>eae blz</p>
+
+    <!--convertendo para numero inteiro ou string-->
+    <!-- number converte tudo para numero-->
+    <!-- string converte tudo para string - 'String(n)' ou n.toString()-->
+    <script>
+      var n1 = Number(window.prompt("digite um numero: ")); // window.parseInt transformar em  inteiro // window.parsefloat em numero real
+      var n2 = Number(window.prompt("digite outro numero: "));
+      var s = n1 + n2;
+      window.alert(`A SOMA ENTRE ${n1} e ${n2} é igual a ${s}`); // concatenação
+      // (number + number) para adição
+      //(string + string) para concatenação
+
+      //`O aluno ${nome} com a ${idade} tirou ${nota}` USANDO ISTO NO NODE
+      //'O aluno vinicius com a 27 tirou 5.5'
+      //s.length // quantos caracteres a string tem
+      //stoUpperCase() // tudo para maiusculas
+      //s.toLowerCase() // tudo para minusculas
+    </script>
+  </body>
+</html>

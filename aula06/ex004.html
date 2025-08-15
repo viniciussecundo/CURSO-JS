@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 20pt arial white;
+        background-color: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <script>
+      var nome = window.prompt("qual o sue nome ?");
+      document.write(
+        `Olá <strong>${nome} </strong> Seu nome tem ${nome.length} letras.<br>`
+      );
+      document.write(`Seu nome em maisculas fica ${nome.toUpperCase()}<br/>`); //conta os caracteres
+      document.write(`Seu nome em maisculas fica ${nome.toLowerCase()}`);
+
+      //n1.tofixed(2) 1545.5 virar 1545.50
+      // n1.tofixed(2).replace('.', ',')
+      //tranformar em valor monetarios n1.toLocaleString('pt-Br',{style: 'currency', currency: 'usd'})
+    </script>
+  </body>
+</html>
