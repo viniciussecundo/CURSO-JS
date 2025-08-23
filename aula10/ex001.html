@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ELEMTENTOS DOM</title>
+    <style>
+      div#area {
+        background: black;
+        color: white;
+        width: 500px;
+        height: 500px;
+        line-height: 200px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="area">CLIQUE AQUI</div>
+    <script>
+      var a = window.document.getElementById("area");
+      a.addEventListener("click", clicar);
+      a.addEventListener("mouseenter", entrar);
+      a.addEventListener("mouseout", sair);
+
+      function clicar() {
+        // var a = window.document.getElementById("area");
+        a.innerText = "CLICASTE 😯";
+        a.style.background = "green";
+      }
+
+      function entrar() {
+        // var a = window.document.getElementById("area");
+        a.innerText = "ENTROU, LA ELE";
+        a.style.backgroundImage =
+          "url('https://images.emojiterra.com/google/noto-emoji/unicode-16.0/color/512px/1f648.png')";
+        // a.style.background = "red";
+      }
+      function sair() {
+        // var a = window.document.getElementById("area");
+        a.innerText = "SAIU, LA ELE";
+        a.style.backgroundImage =
+          "url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJdRrsHXlG_mvH1tEMFV2HJbQygwAgAHAXnw&s')";
+        a.style.color = "black";
+        //a.style.background = "purple";
+      }
+    </script>
+  </body>
+</html>
