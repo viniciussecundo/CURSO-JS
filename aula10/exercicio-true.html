@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MULTIPLICANDO VALORES</title>
+  </head>
+  <style>
+    body {
+      font: arial 20px aquamarine;
+      background-color: black;
+      color: aquamarine;
+      display: flex; /* ativa o flexbox */
+      flex-direction: column; /* organiza os elementos em coluna */
+      align-items: center; /* centraliza horizontalmente */
+      justify-content: center; /* centraliza verticalmente */
+      height: 100vh; /* altura total da tela */
+      font-family: Arial, sans-serif;
+      font-size: 18pt;
+    }
+
+    input,
+    #resultado {
+      margin: 10px 0; /* 10px em cima e embaixo */
+    }
+    #resultado {
+      font-size: 28px; /* aumenta o tamanho do texto do resultado */
+    }
+    h1 {
+      color: aquamarine;
+    }
+  </style>
+  <body>
+    <h1>MULTIPLICANDO VALORES</h1>
+    <input type="number" id="num1" />
+    <p>*</p>
+    <input type="number" id="num2" />
+    <input type="button" onclick="calculo()" id="multiplicar" />
+    <div id="resultado">RESPOSTA</div>
+    <script>
+      function calculo() {
+        var n1 = Number(document.getElementById("num1").value);
+        var n2 = Number(document.getElementById("num2").value);
+        var resultadodiv = document.getElementById("resultado");
+        var s = n1 * n2;
+        resultadodiv.innerHTML = `A multiplicação entre ${n1} e ${n2} é igual a <strong>${s}<strong/>`;
+      }
+    </script>
+  </body>
+</html>
