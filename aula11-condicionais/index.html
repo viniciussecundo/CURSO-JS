@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>condicionais</title>
+  </head>
+  <body>
+    <h1>sistema de multas</h1>
+    Velocidade do carro <input type="number" id="velocidade" /> Km/h
+    <input type="button" value="verificar" onclick="calcular()" />
+    <div id="resultado"></div>
+    <script>
+      function calcular() {
+        var txtv = window.document.querySelector("input#velocidade");
+        var res = window.document.querySelector("div#resultado");
+        var vel = Number(velocidade.value);
+        res.innerHTML = `<p>sua velocidade é de <strong>${vel}</strong></p>`;
+        if (vel > 80) {
+          res.innerHTML += `<p>PARE IMEDIATAMENTE E RECEBA ESTA <strong>MULTA</strong></p>`;
+        }
+      }
+    </script>
+  </body>
+</html>
