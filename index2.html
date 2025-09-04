@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=>, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>De qual país você veio ?</h1>
+    País: <input id="txtpais" type="text" />
+    <input type="button" value="verificar" onclick="verificar()" />
+    <div id="resultado">RESULTADO</div>
+
+    <script>
+      function verificar() {
+        var pais = window.document.querySelector("input#txtpais");
+        var res = document.querySelector("div#resultado");
+        if (pais.value.toLowerCase() == "brasil") {
+          res.innerHTML = "Você é brazuka";
+        } else res.innerHTML = " Você é gringo meu chapa";
+      }
+    </script>
+  </body>
+</html>
