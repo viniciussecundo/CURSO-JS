@@ -1,0 +1,30 @@
+body {
+  background: black;
+  color: white;
+  font: normal 15pt arial;
+}
+
+header {
+  text-align: center;
+}
+
+section {
+  background: white;
+  color: black;
+  border-radius: 10px;
+  padding: 15px;
+  width: 500px;
+  margin: auto;
+  box-shadow: 5px 5px 10px rgba(156, 153, 153, 0.541);
+}
+
+div {
+  text-align: center;
+  padding: 5px;
+}
+
+footer {
+  text-align: center;
+  font-style: italic;
+  padding: 20px;
+}
